@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.vscode/
+
+.env
+
+.streamlit/
+
+conveyor_history.csv
+
+*.gguf
+
+Thumbs.db
+.DS_Store
