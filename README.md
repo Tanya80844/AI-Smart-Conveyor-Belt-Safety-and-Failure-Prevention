@@ -56,7 +56,6 @@ The system combines predictive analytics with Retrieval-Augmented Generation (RA
 
 # 🏗️ System Architecture
 
-> Replace with your architecture image.
 
 <p align="center">
 <img src="assets/system_architecture.png" width="850">
@@ -118,10 +117,9 @@ AI Response
 
 # 📊 Dashboard
 
-> Replace with your dashboard screenshot.
 
 <p align="center">
-<img src="assets/dashboard.png" width="900">
+<img src="assets/Dashboard.png" width="900">
 </p>
 
 ---
